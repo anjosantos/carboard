@@ -16,6 +16,10 @@ The following software needs to be installed on any dev machine:
 ---
 # Dev Workflow
 1. Clone the project.
+	- Go to your default Android Studio project folder (cd <AndroidProjectFolder>)
+	- execute the following command: git clone git@gitlab.com:anjosantos92/carboard.git
+	- Open Android Studio
+	- Open Carboard Project
 
 
 ### Additional Notes:
