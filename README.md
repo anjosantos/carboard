@@ -28,7 +28,7 @@ The following software needs to be installed on any dev machine:
 	- Git add . (Add all changes made)
 	- Git commit -m "Comment Here" (Commit All Chages to local Branch)
 	- *Merging of branches to master is done here*
-	- To push to remote from master branch, execute this line: git push git@gitlab.com:anjosantos92/carboard.git master
+	- To push to remote from master branch, execute this line: git push origin master
 
 ### Additional Notes:
 
