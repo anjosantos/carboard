@@ -1,0 +1,54 @@
+# Carboard[Working Title]: LCD Advertisement Projections for Vehicles Project
+This is the Native Android Mobile Application prototype for Tekton Tech Group.
+All project details to follow.
+
+- application is built using Native Android
+
+
+---
+# Software Prerequisites
+The following software needs to be installed on any dev machine:
+    
+    
+### Windows
+1. Install Android Studio 3.0.1
+
+---
+# Dev Workflow
+1. Clone the project.
+
+
+### Additional Notes:
+
+
+---
+# Environments
+For the backend APIs, there will be 3 environments: DEV, UAT and PROD
+- `DEV`: for local testing
+- `UAT`: for client testing
+- `PROD`: for users 
+
+
+### Switching Environments
+*to follow*
+
+
+---
+# Collaboration Workflow
+*to follow*
+
+---
+# Guides
+If you are unaware of certain tech, you can find basic information/commands in the guides below:
+- Basics
+    - [Git](http://rogerdudler.github.io/git-guide/)
+        - useful commands:
+            - prune all stale remotes: `git remote prune origin`
+            - stash current modified/untracked files: `git stash`
+            - recover stash: `git stash apply --index`
+    - [Basic Git Workflow](https://about.gitlab.com/2016/10/25/gitlab-workflow-an-overview/)
+    - [Markdown](http://commonmark.org/help/)
+    - [TypeScript: Deep Dive](https://www.gitbook.com/book/basarat/typescript)
+- Android
+	- [Library] (https://developer.android.com/index.html)
+            
