@@ -12,15 +12,23 @@ The following software needs to be installed on any dev machine:
     
 ### Windows
 1. Install Android Studio 3.0.1
+2. Install Git
+3. Install Git Bash (A unix bash compiled for Windows)
 
 ---
 # Dev Workflow
 1. Clone the project.
-	- Go to your default Android Studio project folder (cd <AndroidProjectFolder>)
+	- Go to your default Android Studio project folder (cd AndroidProjectFolder)
 	- execute the following command: git clone git@gitlab.com:anjosantos92/carboard.git
 	- Open Android Studio
 	- Open Carboard Project
 
+2. Pushing to Remote
+	- Go to Project Directory (cd AndroidProjectFolder/Carboard)
+	- Git add . (Add all changes made)
+	- Git commit -m "Comment Here" (Commit All Chages to local Branch)
+	- *Merging of branches to master is done here*
+	- To push to remote from master branch, execute this line: git push git@gitlab.com:anjosantos92/carboard.git master
 
 ### Additional Notes:
 
