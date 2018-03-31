@@ -17,13 +17,19 @@ The following software needs to be installed on any dev machine:
 
 ---
 # Dev Workflow
-1. Clone the project.
+1. Configure public ssh key in GitLab
+    - To execute git commands from your local machine, you need to add your public key in Gitlab.
+    - This is done through https://gitlab.com/profile/keys.
+    - There are instructions provided on how to generate a new key or to use an existing one.
+    - Once your ssh key is configured, you will be able to clone the project.
+
+2. Clone the project.
 	- Go to your default Android Studio project folder (cd AndroidProjectFolder)
 	- execute the following command: git clone git@gitlab.com:anjosantos92/carboard.git
 	- Open Android Studio
 	- Open Carboard Project
 
-2. Pushing to Remote
+3. Pushing to Remote
 	- Go to Project Directory (cd AndroidProjectFolder/Carboard)
 	- Git add . (Add all changes made)
 	- Git commit -m "Comment Here" (Commit All Chages to local Branch)
